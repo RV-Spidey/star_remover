@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Remover - Remove ** from Text</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⭐ Star Remover</h1>
+            <p>Remove "**" from your text content</p>
+        </header>
+        
+        <main>
+            <div class="input-section">
+                <label for="inputText">Enter your text:</label>
+                <textarea 
+                    id="inputText" 
+                    placeholder="Paste your text here that contains ** characters..."
+                    rows="8"
+                ></textarea>
+                <div class="button-group">
+                    <button id="removeStars" class="btn-primary">Remove ** Characters</button>
+                    <button id="clearInput" class="btn-clear">Clear Input</button>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <label for="outputText">Cleaned text:</label>
+                <textarea 
+                    id="outputText" 
+                    placeholder="Your cleaned text will appear here..."
+                    rows="8"
+                    readonly
+                ></textarea>
+                <div class="button-group">
+                    <button id="copyText" class="btn-secondary">Copy to Clipboard</button>
+                    <button id="clearOutput" class="btn-clear">Clear Output</button>
+                </div>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Original length:</span>
+                    <span id="originalLength">0</span> characters
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Cleaned length:</span>
+                    <span id="cleanedLength">0</span> characters
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">** characters removed:</span>
+                    <span id="starsRemoved">0</span>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Simple tool to remove ** characters from your text</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
